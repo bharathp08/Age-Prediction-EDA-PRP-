@@ -1,0 +1,51 @@
+VOICE DATASET EDA SUMMARY
+========================================
+
+Total samples: 1347
+
+Missing files: 0
+
+Avg duration: 3.72 sec
+
+Min duration: 1.22 sec
+
+Max duration: 12.79 sec
+
+
+Age distribution:
+
+age
+twenties     449
+thirties     357
+fourties     213
+fifties      162
+sixties       73
+teens         59
+seventies     30
+eighties       4
+Name: count, dtype: int64
+
+
+Gender distribution:
+
+gender
+male      1032
+female     307
+other        5
+Name: count, dtype: int64
+
+
+Accent distribution (top 10):
+
+accent
+us            505
+england       268
+indian        111
+australia      61
+canada         57
+newzealand     26
+ireland        23
+scotland       22
+african         9
+wales           9
+Name: count, dtype: int64

@@ -1,0 +1,24 @@
+{
+  "total_images": 40440,
+  "valid_images": 40440,
+  "train_images": 33432,
+  "test_images": 7008,
+  "width_min": 128,
+  "width_max": 128,
+  "height_min": 128,
+  "height_max": 128,
+  "width_mean": 128.0,
+  "height_mean": 128.0,
+  "aspect_ratio_mean": 1.0,
+  "file_size_kb_mean": 7.7822004821958455,
+  "global_rgb_mean": [
+    0.4506123889484521,
+    0.3787852395407655,
+    0.3382732107284922
+  ],
+  "global_rgb_std": [
+    0.28923379599016746,
+    0.2660078079469738,
+    0.26296878589326395
+  ]
+}
