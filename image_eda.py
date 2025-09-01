@@ -1,4 +1,4 @@
-# image_eda.py — Top 1% quality EDA for regression (ages as folder names)
+
 import os
 import cv2
 import math
